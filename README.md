@@ -10,9 +10,9 @@ An intelligent, full-stack application designed to parse PDF resumes and GitHub 
 ## Quick Start
 1. Add `.env` in `backend/` with `OPENAI_API_KEY` (and optionally `GITHUB_TOKEN`).
 2. Boot the cluster:
-   ```bash
-   docker-compose up --build
-   ```
+ ```bash
+ docker-compose up --build
+ ```
 3. Open `http://localhost:3001` in your browser.
 
 ## Key Features
